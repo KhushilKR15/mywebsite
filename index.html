@@ -1,7 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced HTML5 Page</title>
+</head>
 <body>
-  hello. this is my first html program. <n> i will make more websites]</n>
+
+    <header>
+        <h1>My Advanced HTML5 Page</h1>
+        <p>A demonstration of various HTML5 features without CSS or JavaScript.</p>
+    </header>
+
+    <nav>
+        <h2>Navigation</h2>
+        <ul>
+            <li><a href="#article">Main Article</a></li>
+            <li><a href="#media">Media Section</a></li>
+            <li><a href="#form">Contact Form</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <article id="article">
+            <h2>Main Article Title</h2>
+            <p>This is the main content of the page. It's wrapped in an <strong>&lt;article&gt;</strong> tag, which is a self-contained piece of content.</p>
+
+            <section>
+                <h3>Article Section 1</h3>
+                <p>This is a subsection within the article, using the <em>&lt;section&gt;</em> tag to group related content.</p>
+            </section>
+
+            <section id="media">
+                <h3>Media Elements</h3>
+                <p>Here are examples of media tags:</p>
+                
+                <figure>
+                    <img src="https://via.placeholder.com/400x200" alt="A 400x200 placeholder image.">
+                    <figcaption>Fig.1 - A placeholder image using &lt;figure&gt; and &lt;figcaption&gt;.</figcaption>
+                </figure>
+
+                <h4>Video Content</h4>
+                <video controls width="400">
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </section>
+
+            <section>
+                <h3>Interactive Details</h3>
+                <details>
+                    <summary>Click to see more details</summary>
+                    <p>This content was hidden and is now visible. This is achieved using only the &lt;details&gt; and &lt;summary&gt; tags.</p>
+                </details>
+            </section>
+
+        </article>
+
+        <aside>
+            <h2>Aside Content</h2>
+            <p>This is an &lt;aside&gt; block. It contains content that is tangentially related to the main content, like a sidebar.</p>
+        </aside>
+
+        <section id="form">
+            <h2>Contact Form</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <p>
+                        <label for="name">Name:</label><br>
+                        <input type="text" id="name" name="user_name" required>
+                    </p>
+                    <p>
+                        <label for="email">Email:</label><br>
+                        <input type="email" id="email" name="user_email" required>
+                    </p>
+                    <p>
+                        <label for="appointment">Appointment Date:</label><br>
+                        <input type="date" id="appointment" name="appointment_date">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Feedback</legend>
+                     <p>
+                        <label>Service Rating:</label><br>
+                        <input type="radio" id="rating1" name="rating" value="1"> <label for="rating1">Poor</label>
+                        <input type="radio" id="rating2" name="rating" value="2"> <label for="rating2">Average</label>
+                        <input type="radio" id="rating3" name="rating" value="3"> <label for="rating3">Good</label>
+                    </p>
+                    <p>
+                        <input type="checkbox" id="newsletter" name="newsletter" checked>
+                        <label for="newsletter">Subscribe to our newsletter</label>
+                    </p>
+                    <p>
+                        <label for="comments">Comments:</label><br>
+                        <textarea id="comments" name="user_comments" rows="4" cols="50"></textarea>
+                    </p>
+                </fieldset>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Data Table</h2>
+            <table border="1">
+              <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Inventory</th>
+                    <th>Price</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                    <td>Widget A</td>
+                    <td>150</td>
+                    <td>$10.00</td>
+                </tr>
+                <tr>
+                    <td>Widget B</td>
+                    <td>200</td>
+                    <td>$15.50</td>
+                </tr>
+              </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Website. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>
